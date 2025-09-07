@@ -1,9 +1,11 @@
 # Online Food Ordering System 🍽️
 
 # Overview
+
 This project is an Online Food Ordering System built using the Python Django framework. It allows users to browse a food menu, place orders, and receive confirmation. The system is designed with a responsive and user-friendly interface.
 
 # Features
+
 <b>User Registration & Login:</b> Secure user authentication system. <br>
 
 <b>Food Menu Display:</b> View all available food items.<br>
@@ -23,23 +25,21 @@ This project is an Online Food Ordering System built using the Python Django fra
 <b>Database:</b> SQLite (or mention if you used another database)<br>
 
 # Installation
+
 1. <b>Clone the repository:</b> <br>
-    git clone https://github.com/your-username/online-food-ordering-system.git <br>
-    cd online-food-ordering-system <br>
+   git clone https://github.com/your-username/online-food-ordering-system.git <br>
+   cd online-food-ordering-system <br>
 
 2. <b>Create and activate a virtual environment:</b> <br>
-     python -m venv venv <br>
-     source venv/bin/activate  # For Windows: venv\Scripts\activate
+   python -m venv venv <br>
+   source venv/bin/activate # For Windows: venv\Scripts\activate
 
 3. <b>Install the required packages:</b> <br>
-     pip install -r requirements.txt <br>
-     
+   pip install -r requirements.txt <br>
 4. <b>Apply database migrations:</b> <br>
-    python manage.py migrate <br>
-    
+   python manage.py migrate <br>
 5. <b>Run the server:</b> <br>
-    python manage.py runserver <br>
-    
+   python manage.py runserver <br>
 6. Visit the application at http://127.0.0.1:8000/.
 
 # How to Use
@@ -55,6 +55,7 @@ This project is an Online Food Ordering System built using the Python Django fra
 <b>Order History:</b> View your previous orders from the profile section.
 
 # Contact
+
 For any inquiries or feedback, reach out to me via LinkedIn or Email. <br>
-<b>Linkedin Profile :</b> <a href="https://www.linkedin.com/in/therandhirray"> therandhirray </a> <br>
-<b>Email :</b> er.randhirray@gmail.com
+<b>Linkedin Profile :</b> <a href="https://www.linkedin.com/in/niteshsingh"> niteshsingh </a> <br>
+<b>Email :</b> er.niteshsingh@gmail.com
