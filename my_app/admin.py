@@ -5,4 +5,4 @@ from .models import *
 # admin.site.register(Register_User)
 admin.site.register(Recipe)
 admin.site.register(Order)
-
+admin.site.register(Support)

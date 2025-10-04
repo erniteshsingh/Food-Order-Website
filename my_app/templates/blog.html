@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block title %} Blog {% endblock %}
+{% block content %}
+
+<div class="container-fluid bg-warning text-dark py-5 text-center shadow-sm">
+    <h1 class="fw-bold">🍴 Foodie’s Blog</h1>
+    <p class="lead">Explore recipes, healthy tips & food stories!</p>
+</div>
+
+<div class="container py-5">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="/media/recipes/roti.webp"
+                    class="card-img-top fixed-img" alt="Healthy Food">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold"> Healthy Food Habits to
+                        Start Today</h5>
+                    <p class="card-text text-muted">Discover simple changes in
+                        your diet that can make a big difference in your
+                        lifestyle.</p>
+                    <a href="/" class="btn btn-warning text-dark fw-bold">Order
+                        Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="/media/recipes/burger.webp"
+                    class="card-img-top fixed-img" alt="Street Food">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Top Street Foods You Must
+                        Try</h5>
+                    <p class="card-text text-muted">From spicy chaats to
+                        mouthwatering kebabs, explore the best street foods in
+                        town.</p>
+                    <a href="/"
+                        class="btn btn-warning text-dark fw-bold">Order
+                        Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="/media/recipes/drink.jpg"
+                    class="card-img-top fixed-img" alt="Drinks">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Refreshing Summer Drinks
+                        Recipes</h5>
+                    <p class="card-text text-muted">Beat the heat with
+                        easy-to-make refreshing drinks that keep you hydrated
+                        and cool.</p>
+                    <a href="/"
+                        class="btn btn-warning text-dark fw-bold">Order
+                        Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .fixed-img {
+        height: 220px;
+        object-fit: cover;
+        border-top-left-radius: .5rem;
+        border-top-right-radius: .5rem;
+    }
+    .slider-img {
+        height: 450px;
+        object-fit: cover;
+    }
+</style>
+
+{% endblock %}

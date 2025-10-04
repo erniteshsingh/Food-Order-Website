@@ -4,8 +4,9 @@
 
 <div class="container mt-5 mb-5">
 
-    <form class="col-4 mx-auto card p-3 shadow-lg" method="post" enctype="multipart/form-data">
-    {% csrf_token %}
+    <form class="col-4 mx-auto card p-3 shadow-lg" method="post"
+        enctype="multipart/form-data">
+        {% csrf_token %}
         <h2 class="text-center text-warning">Register</h2>
 
         {% if messages %}
@@ -15,32 +16,38 @@
             {% endfor %}
         </div>
         {% endif %}
-
         <div class="mb-3">
             <label for="exampleInputEmail1" class="form-label">Firstname</label>
-            <input type="text" class="form-control" name="first_name" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <input type="text" class="form-control" name="first_name"
+                id="exampleInputEmail1" aria-describedby="emailHelp">
         </div>
         <div class="mb-3">
             <label for="exampleInputEmail1" class="form-label">Lastname</label>
-            <input type="text" class="form-control" name="last_name" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <input type="text" class="form-control" name="last_name"
+                id="exampleInputEmail1" aria-describedby="emailHelp">
         </div>
         <div class="mb-3">
             <label for="exampleInputEmail1" class="form-label">Email</label>
-            <input type="Email" class="form-control" name="email" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Example@gmail.com">
+            <input type="Email" class="form-control" name="email"
+                id="exampleInputEmail1" aria-describedby="emailHelp"
+                placeholder="Example@gmail.com">
         </div>
         <div class="mb-3">
             <label for="exampleInputEmail1" class="form-label">Username</label>
-            <input type="text" class="form-control" name="username" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <input type="text" class="form-control" name="username"
+                id="exampleInputEmail1" aria-describedby="emailHelp">
         </div>
         <div class="mb-3">
-            <label for="exampleInputPassword1" class="form-label">Password</label>
-            <input type="password" class="form-control" name="password" id="exampleInputPassword1">
+            <label for="exampleInputPassword1"
+                class="form-label">Password</label>
+            <input type="password" class="form-control" name="password"
+                id="exampleInputPassword1">
         </div>
 
         <p>Already have Account !! <a href="/login/">Login Here</a></p>
-        <button type="submit" class="btn btn-primary col-4 mx-auto">Register</button>
-    </form>  
+        <button type="submit"
+            class="btn btn-primary col-4 mx-auto">Register</button>
+    </form>
 </div>
-
 
 {% endblock %}
